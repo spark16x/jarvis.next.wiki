@@ -68,7 +68,7 @@ This section provides instructions for those interested in setting up a developm
 1.  **Clone the Repository:**
     Open your terminal or command prompt and navigate to the directory where you want to clone the project. Then, run the following command:
     ```bash
-    git clone [https://github.com/spark16x/jarvis.next.git](https://github.com/spark16x/jarvis.next.git)
+    git clone https://github.com/spark16x/jarvis.next.git
     cd jarvis.next
     ```
 
@@ -91,34 +91,40 @@ To start the development server and see Jarvis.next in your browser, run one of 
 
 ```bash
 npm run dev
+```
 or
 
-Bash
+```bash
 
 yarn dev
+```
 This will usually start the development server at http://localhost:3000. Open this URL in your web browser to view the application.
 
 Building for Production (Future)
 Instructions for building a production-ready version of Jarvis.next will be provided in the future as the project matures. Typically, this involves commands like:
 
-Bash
+```bash
 
 npm run build
+```
 or
 
-Bash
+```bash
 
 yarn build
+```
 And then starting the production server with:
 
-Bash
+```bash
 
 npm run start
+```
 or
 
-Bash
+```bash
 
 yarn start
+```
 4. Usage
 This section will detail how to interact with Jarvis.next once it has more user-facing features.
 
