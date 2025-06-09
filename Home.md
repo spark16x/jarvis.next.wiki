@@ -1,4 +1,6 @@
-# Jarvis.next Wiki
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Jarvis&animation=fadeIn" alt="Magic"></img>
+</p>
 
 Welcome to the official wiki for Jarvis.next, a personal assistant project by Pratham Vig built with Next.js! This wiki aims to provide comprehensive documentation about the project, its features, development process, and how you can get involved.
 
